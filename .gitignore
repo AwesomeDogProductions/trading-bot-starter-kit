@@ -1,0 +1,25 @@
+# API keys and secrets: never commit these
+.env
+.env.*
+*.key
+*secret*
+
+# Your own trading data
+logs/
+reports/
+control/
+*.csv
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Mac and Windows clutter
+.DS_Store
+Thumbs.db
+
+# Old versions and backups
+*_before_*
+paperbot_v*.py
